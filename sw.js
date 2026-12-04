@@ -1,9 +1,9 @@
 // 自動生成（scripts/postbuild.mjs）。一度ひらけばオフラインでも遊べるようにする
-const CACHE = 'ika-zukan-e6b20fa562d6';
+const CACHE = 'ika-zukan-6d36bd6c8732';
 const FILES = [
   "./",
-  "./assets/index-CkpYb_lT.js",
-  "./assets/style-Dwo6wxdM.css",
+  "./assets/index-C-nIvQIh.js",
+  "./assets/style-C2ZaqDQe.css",
   "./icon.svg",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
@@ -33,6 +33,8 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  // ほかのサーバー（ランキングなど）への通信は、そのままネットに流す（保存した版を見せない）
+  if (new URL(req.url).origin !== self.location.origin) return;
   // ページ本体（HTML）はネットを優先して、つねに最新版を読む。オフラインのときだけ保存した版を使う
   if (req.mode === 'navigate') {
     e.respondWith(
