@@ -1,8 +1,8 @@
 // 自動生成（scripts/postbuild.mjs）。一度ひらけばオフラインでも遊べるようにする
-const CACHE = 'ika-zukan-b50bba0e536a';
+const CACHE = 'ika-zukan-e6b20fa562d6';
 const FILES = [
   "./",
-  "./assets/index-DBsJVf3D.js",
+  "./assets/index-CkpYb_lT.js",
   "./assets/style-Dwo6wxdM.css",
   "./icon.svg",
   "./icons/apple-touch-icon.png",
